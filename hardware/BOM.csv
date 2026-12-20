@@ -1,0 +1,14 @@
+qty,ref,part,value,supplier,unit_price_usd,total_usd,notes
+3,"U1,U2,U3",ADS1299,24-bit 8ch ADC,TI / distributor,22.0,66.0,"Main cost - check pinout, do not substitute variant without checking"
+1,U4,MCU BLE+USB,ESP32-S3 / nRF52840 class,Distributor,8.5,8.5,"BLE + USB, SPI master for 3x ADS1299"
+1,J1,USB-C connector,USB-C 16p,Distributor,1.2,1.2,USB data + charge
+1,J2,Battery connector,JST-PH 2p,Distributor,0.45,0.45,"Protected cell only, check polarity"
+1,J3,Electrode header,2x12 header / FFC,Distributor,1.8,1.8,18ch + REF + BIAS + GND
+8,C1-C8,Decoupling cap,100nF 0402,Distributor,0.08,0.64,Per ADS1299 supply
+4,C9-C12,Bulk cap,10uF 0805,Distributor,0.22,0.88,Power rails
+3,R1-R3,SPI pull / series,100R 0402,Distributor,0.05,0.15,SPI series
+2,"REG1,REG2",LDO regulator,3.3V / 2.5V LDO,Distributor,1.1,2.2,"Analog + digital, low noise"
+1,X1,Crystal,32MHz,Distributor,0.85,0.85,MCU clock
+1,X2,Crystal,2.048MHz,Distributor,0.95,0.95,ADS1299 clock ref
+1,PCB,PCB 80x55mm,4-layer,Fab,12.0,12.0,"Small batch estimate, in BOM for completeness"
+1,MISC,Passives / LEDs / switches,Assorted,Distributor,7.23,7.23,"LEDs, buttons, ESD, ferrites - reconciling line"
