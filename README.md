@@ -1,5 +1,8 @@
 # AlienEEG - 18-Channel Open EEG System
 
+<img width="2048" height="1152" alt="image" src="https://github.com/user-attachments/assets/1bf3659c-f1ad-4816-b32f-2e3126a4fffb" />
+
+
 > **TaoishTechy/alien_eeg** - Open, buildable, auditable EEG.
 > 18 used channels (24 hardware) | 3x ADS1299 | 24-bit | 250 SPS | BLE + USB | ~$102.85 board BOM
 >
